@@ -1,0 +1,16 @@
+{
+    "label2id": {
+        "track_order": 0,
+        "cancel_order": 1,
+        "get_refund": 2,
+        "create_account": 3,
+        "check_payment_methods": 4
+    },
+    "id2label": {
+        "0": "track_order",
+        "1": "cancel_order",
+        "2": "get_refund",
+        "3": "create_account",
+        "4": "check_payment_methods"
+    }
+}
